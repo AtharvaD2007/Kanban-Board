@@ -1,16 +1,65 @@
-# React + Vite
+# Kanban Board
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive Kanban Board built using React.js.
 
-Currently, two official plugins are available:
+This project helps users manage tasks using a clean drag-free Kanban workflow with:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- To Do
+- Doing
+- Done
+- Urgent Tasks tracking
+- Local storage persistence
+- Deadline management
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+### Task Management
+- Add tasks
+- Move tasks between columns
+- Mark tasks as completed
+- Move completed tasks back
+- Remove tasks from board
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Deadline System
+- Optional deadline while creating tasks
+- Detects:
+  - Due today tasks
+  - Overdue tasks
+- Urgent tasks section
+
+### Local Storage
+Tasks remain saved even after:
+- Refreshing browser
+- Closing browser
+- Reopening website
+
+### Statistics Dashboard
+Displays:
+- Total To Do tasks
+- Tasks in progress
+- Completed tasks
+
+---
+
+## Tech Stack
+
+- React.js
+- JavaScript
+- CSS3
+- LocalStorage API
+
+---
+
+## Folder Structure
+
+```bash
+src/
+│
+├── components/
+│   ├── Board.jsx
+│   └── UrgentTasks.jsx
+│
+├── App.jsx
+├──
